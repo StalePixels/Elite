@@ -1,0 +1,29 @@
+# The screens in the station. For test/next/game.py.
+watch view 1
+watch danger 1
+2.0 tap SPACE
+4.0 tap SPACE
+6.0 tap I
+7.0 snap
+7.5 tap O
+8.5 snap
+9.0 hold M 0.5
+9.8 tap D
+11.0 snap
+11.5 tap P
+12.5 snap
+13.0 tap K
+14.0 snap
+14.5 tap 2
+15.5 snap
+16.0 tap 3
+16.6 tap ENTER
+18.5 snap
+20.0 tap 4
+21.5 snap
+22.0 tap 2
+22.6 tap ENTER
+24.5 snap
+25.0 tap ENTER
+26.5 snap
+27.0 end

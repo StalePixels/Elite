@@ -1,0 +1,6 @@
+../../lib/gitinit2gameshit/src/dma/sp_dma_copy.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_4bpp_pattern_upload.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_clip_set.c
+panel.c
+scope.c
+blit.asm

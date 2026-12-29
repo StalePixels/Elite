@@ -1,0 +1,10 @@
+# ELITE is the full path of this project.
+# The start-up: the NEX finds the original beside it and shows the loading screen.
+put $ELITE/build/release/Elite.nex /elite/Elite.nex
+put $ELITE/original/ELITE128.TAP /elite/ELITE128.TAP
+autostart .cd "/elite"
+autostart .nexload Elite.nex
+no-network
+mame -nothrottle
+layer2 10.5 end
+seconds 11

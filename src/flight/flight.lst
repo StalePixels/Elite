@@ -1,0 +1,11 @@
+maths.c
+move.c
+ships.c
+think.c
+ships_pass.c
+ours.c
+talk.c
+jump.c
+pass.c
+dust.c
+fast.asm

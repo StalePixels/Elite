@@ -1,0 +1,16 @@
+# The end of the game and the way back to the title. For test/next/game.py.
+watch view 1
+watch danger_light 1
+watch dead 1
+watch asks 1
+2.0 tap SPACE
+4.0 tap SPACE
+6.5 tap 1
+14.0 poke bank 00000000
+14.0 poke shield_front 0000
+14.05 poke dead 01
+14.6 snap
+16.0 snap
+19.0 snap
+25.0 snap
+26.0 end

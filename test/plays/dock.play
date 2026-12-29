@@ -1,0 +1,26 @@
+# The docking computer, then almost no energy. For test/next/game.py.
+watch view 1
+watch danger 1
+watch docker_on 1
+watch dead 1
+2.0 tap SPACE
+4.0 tap SPACE
+6.0 poke cmdr+0x38 ff
+6.2 poke cmdr+0x2c 04
+6.5 tap 1
+14.0 tap 2
+14.6 snap
+15.0 hold A 1.2
+15.6 snap
+17.0 tap 1
+18.0 tap C
+19.0 snap
+22.5 when danger 0 10
+24.0 snap
+25.0 tap 1
+33.0 poke bank 0000000000
+33.2 poke shield_front 0000
+35.0 snap
+37.0 snap
+44.0 snap
+45.0 end

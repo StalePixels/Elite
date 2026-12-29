@@ -1,0 +1,6 @@
+title.c
+record.c
+card.c
+../../lib/gitinit2gameshit/src/input/sp_joy1_read.c
+../../lib/gitinit2gameshit/src/irq/sp_irq_save.c
+../../lib/gitinit2gameshit/src/irq/sp_irq_restore.c

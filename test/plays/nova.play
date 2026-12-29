@@ -1,0 +1,15 @@
+# The sun that explodes, seen from the front. For test/next/game.py.
+watch nova_radius 1
+watch dead 1
+2 tap SPACE
+4 tap SPACE
+6 poke cmdr+0x2d 01
+6.5 tap 1
+14 poke planet 000080000080000082
+14 poke sun 000000000000000004
+14.5 snap
+18 snap
+22 snap
+26 snap
+30 snap
+34 end

@@ -1,0 +1,49 @@
+# Buy, sell, equip, save, load. For test/next/game.py.
+watch view 1
+watch cmdr+0x12 4
+watch cmdr+0x17 2
+watch cmdr+0x2f 1
+2.0 tap SPACE
+4.0 tap SPACE
+6.0 tap 2
+7.5 tap 5
+8.5 tap ENTER
+11 snap
+11.5 tap ENTER
+12.5 tap P
+14 snap
+15 tap 3
+17 tap 2
+18 tap ENTER
+21 snap
+22 tap 4
+23.5 tap 2
+24.5 tap ENTER
+27 snap
+28 tap L
+30 snap
+31 tap SYM
+33 snap
+33.5 tap 2
+34.5 tap B
+35.0 tap O
+35.5 tap B
+36.0 tap ENTER
+39 snap
+40 tap 3
+42 snap
+43 tap CAPS
+44 tap 1
+46 snap
+47 tap Y
+49 tap 1
+50.5 tap B
+51 tap O
+51.5 tap B
+52 tap ENTER
+55 snap
+56 tap 3
+58 snap
+59 tap SPACE
+61 snap
+62 end

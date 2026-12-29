@@ -1,0 +1,18 @@
+# Docking through the slot, then into the side of the station. For test/next/game.py.
+watch view 1
+watch danger 1
+watch dead 1
+2 tap SPACE
+4 tap SPACE
+6.5 tap 1
+14 poke ships 0000000000008403000000000000ff0000007f0000007f00000000
+15 snap
+17.5 snap
+20 when danger 0 12
+24.5 snap
+25 tap 1
+33 poke ships 000000000000bc0200007f000000000000007f000000000000007f
+34 snap
+37 snap
+44 snap
+45 end

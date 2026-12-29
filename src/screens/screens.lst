@@ -1,0 +1,14 @@
+text.c
+galaxy.c
+trade.c
+keys.c
+prompt.c
+draw.c
+pages.c
+deals.c
+charts.c
+screens.c
+../../lib/gitinit2gameshit/src/dma/sp_dma_fill.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_hide.c
+../../lib/gitinit2gameshit/src/sprite/sp_spr_attr5_set.c
+../../lib/gitinit2gameshit/src/tilemap/sp_tmap_clip_set.c

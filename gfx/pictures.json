@@ -1,0 +1,19 @@
+{
+ "regions": [
+  {"name": "orig", "page": 54, "first": "0x6048",
+   "pieces": [{"file": 1, "offset": 7109, "length": 40801}]}
+ ],
+ "groups": [
+  {"name": "panel", "region": "orig", "page": 61, "pages": 2, "pictures": ["panel"]}
+ ],
+ "sets": [
+  {"name": "game", "first": 0, "count": 256}
+ ],
+ "pictures": [
+  {"id": "panel/board", "region": "orig", "address": "0xC800", "kind": "screen",
+   "width_bytes": 32, "height": 64, "sets": ["game"]}
+ ],
+ "data": [
+  {"id": "orig", "region": "orig", "address": "0x6048", "length": 40801}
+ ]
+}

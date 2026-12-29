@@ -1,0 +1,31 @@
+# Hyperspace to a near system, and pirates there. For test/next/game.py.
+watch view 1
+watch danger_light 1
+watch countdown 1
+watch witch 1
+watch dead 1
+watch cmdr+0x2e 1
+2.0 tap SPACE
+4.0 tap SPACE
+6.0 tap O
+7.0 hold M 0.24
+7.8 tap D
+8.6 snap
+9.0 tap 1
+15.0 tap H
+17.0 snap
+17.5 when view 0 5
+20.5 snap
+26.0 snap
+27.0 tap J
+28.5 tap J
+30.0 tap J
+31.0 poke pass_count 01
+33.0 poke pass_count 01
+35.0 poke pass_count 01
+36.0 snap
+38.0 poke pass_count 01
+40.0 snap
+44.0 snap
+48.0 snap
+50.0 end

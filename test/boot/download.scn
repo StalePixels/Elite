@@ -1,0 +1,10 @@
+# ELITE is the full path of this project.
+# With no original on the card, the start-up downloads it from the server in
+# game.cfg and saves it. At real speed, as any test with a network.
+put $ELITE/build/release/Elite.nex /elite/Elite.nex
+autostart .cd "/elite"
+autostart .nexload Elite.nex
+live cdn.nextbestnetwork.com
+check /elite/ELITE128.TAP $ELITE/original/ELITE128.TAP
+snap 12 40
+seconds 45

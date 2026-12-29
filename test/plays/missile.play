@@ -1,0 +1,25 @@
+# Our missile, E.C.M. of both sides, and lasers. For test/next/game.py.
+watch dead 1
+watch missile_state 1
+watch cmdr+0x2f 1
+watch cmdr+0x14 2
+watch ecm_time 1
+2 tap SPACE
+4 tap SPACE
+6 poke cmdr+0x31 ff
+6.5 tap 1
+14 poke ships+39 000000000000b80b000000000000ff0000007f0000007f000000000400000000410450326d7e00
+14.3 tap T
+15.5 snap
+16 tap F
+16.8 snap
+18.5 snap
+20 snap
+22 snap
+24 poke ships+39 0000000000000807000000000000ff0000007f0000007f0000000004000000004104fafd687e00
+24.5 hold A 3
+25.5 snap
+28 tap E
+28.3 snap
+30 snap
+31 end

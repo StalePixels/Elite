@@ -1,0 +1,33 @@
+# Offer, reward, refugees, nova. For test/next/game.py.
+watch view 1
+watch cmdr+0x5b 2
+watch cmdr+0x11 1
+watch cmdr+0x2d 2
+watch dead 1
+2.0 tap SPACE
+4.0 tap SPACE
+6.0 poke cmdr+0x11 01
+6.0 poke cmdr+0x5b 01
+6.1 poke cmdr+0x38 ff
+6.5 tap 1
+14.0 tap C
+19.5 snap
+21 tap Y
+22.5 snap
+24 tap SPACE
+26.5 snap
+27 tap 1
+35 poke cmdr+0x5b 05
+35.2 tap C
+41 snap
+42 tap SPACE
+44.5 snap
+45 poke cmdr+0x2d 01
+45.5 tap 2
+47.5 snap
+48 tap Y
+50 snap
+51 tap 1
+56.5 snap
+60 snap
+62 end
