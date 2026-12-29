@@ -1,8 +1,18 @@
 # Elite Enhancer
 
-A mod for the ZX Spectrum Next of Elite for the 128K Spectrum, published by Firebird. The ships are solid and shaded instead of wire frames, space moves smoothly, and the panel and all screens have colours. The game plays as the original does. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+A mod for the ZX Spectrum Next of Elite for the 128K Spectrum, by David Braben and Ian Bell, published by Firebird. The ships are solid and shaded instead of wire frames, space moves smoothly, and the panel and all screens have colours. The game plays as the original does. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 <img src="docs/screenshots/pirates.png" width="256" height="192" alt="Six pirates in front of a planet"> <img src="docs/screenshots/docking.png" width="256" height="192" alt="The slot of the station, on the way in"> <img src="docs/screenshots/chart.png" width="256" height="192" alt="The chart of the near systems">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Elite Enhancer](https://spun.nextbestnetwork.com/catalogue/ej03n6). On a Next with SPUN:
+
+```
+.spun get ej03n6
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/ej03n6/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/elite](https://www.stalepixels.com/dev/spooge/elite/).
 
 ## Start it
 
